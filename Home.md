@@ -1,1 +1,1 @@
-Welcome to the socializer wiki!
+Welcome to the socializer's wiki! On this page you will see the roadmap, list of available and planned features, and a few tutorials if you are interested in translating this project into your native language.
