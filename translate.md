@@ -12,7 +12,7 @@ Currently, I am using gettext for writing messages in socializer. It means that 
 
 In order to start the translation process, you will have to download a template file. This file contains the messages that should be translated into your language. This is the link for the most recent version for the translation template:
 
-[Download Socializer's translation template](https://dl.dropboxusercontent.com/u/55398785/socializer.pot)
+[Download Socializer's translation template](https://dl.dropboxusercontent.com/u/55398785/socializer.zip)
 
 ## Adding a new language
 
@@ -20,7 +20,7 @@ if you want to add a new language to this project, please do the following steps
 
 * At first, please go to the translators team section on this page, and look if your translation already exists and if so, check if there's someone working on it.
 * If your language is not listed in that section, download the translation template.
-* Once downloaded, change its extension from .pot to .po.
+* Once downloaded, unzip the file and change its extension from .pot to .po.
 * Open that file with poedit and start translating. The process is quite easy, you will have a list and three edit boxes where are the original term in English, the translation for that term and a field for putting notes, respectively. Press tab and shift tab for changing between these controls. Once you have translated a term, go to the list and look for the next untranslated word.
 * When finished, save the file as socializer.po. If you see compiler errors, try to fix those before proceed. When you save the file, you will see a new file is created, with the .mo extension. In this example, you will see there are two files, socializer.po and socializer.mo. Make sure the .mo file is created.
 * Compress both socializer.po and socializer.mo in a zip file, and upload it to somewhere that could be accessed in a browser (like dropbox, yandex.disc, meo cloud, one drive, google drive, etc) and send me the link. You can contact me on twitter, by mentioning [@manuelcortez00](https://twitter.com/manuelcortez00) or [send me a message in VK](http://vk.com/manuelcortez).
