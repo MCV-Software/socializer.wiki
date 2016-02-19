@@ -6,7 +6,7 @@ Welcome to the socializer's translations page! here you will find some useful in
 
 Currently, I am using gettext for writing messages in socializer. It means that it will require you work with .po (portable object) files that bind translated strings to the program's source code. There are several ways for dealing with these kind of files, but I suggest you to use poedit, mainly because it simplifies the work and it will help you to have a better translation.
 
-[Download the last poEdit version from their website,](http://poedit.net/) install it by following its wizard, fill in your information (once you open PoEdit for first time, you will see a dialogue where you can write some information. Please make sure of filling your first and last name, your email address and language you work with), continue reading to download the needed file and start to translating.
+[Download the last poEdit version from their website,](http://poedit.net/) install it by following its wizard, fill in your information (once you open PoEdit for the first time, you will see a dialogue where you can write initial information. Please make sure that you have filled out your first and last name, your email address and the language you are working with), Find the download for the needed file below, and feel free to start translating after.
 
 ## download the translation template
 
