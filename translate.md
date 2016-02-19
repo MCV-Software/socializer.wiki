@@ -12,6 +12,8 @@ Currently, I am using gettext for writing messages in socializer. It means that 
 
 In order to start the translation process, you will have to download a template file. This file contains the messages that should be translated into your language. This is the link for the most recent version for the translation template:
 
+[Download Socializer's translation template](https://dl.dropboxusercontent.com/u/55398785/socializer.pot)
+
 ## Adding a new language
 
 if you want to add a new language to this project, please do the following steps:
